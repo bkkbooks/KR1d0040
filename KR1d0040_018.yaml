@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1d0040/krp/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附授長兒儀禮跋儀禮十有七篇依古經録出其斷節分注則本之信齊楊先生夫其辨寢廟之四方位名吉凶之尊卑節級拜興之繁省體名肉物之貴賤饌設之隂陽嗚呼小子來前若是其雜也抑小而非大也而深察之非節欲强力者不足以終其事非心存無放者不足以紀其數非忠厚慘怛者不足以致其情大道依之以為實體精爽㑹之以為守氣何以識其必然如今禮簡矣爾心或不存力或不足即容且失莊立且失位拜興且忘其數况多文縟節如斯禮乎豈特如是即試讀斯經爾口誦之心思之則經曲章句錙銖可竭不然則雖盡篇底卷終置書而茫然以此而推之讀斯書也履斯禮也必一息無間者乃能之必一念無荒者乃能之無間無荒乃仁義不去諸心者能之是雜也小也正聖人所謂卑也禮愈卑則業愈廣爾其學之習之玩之復之昌黎韓公有云子誦其文則思其義習其儀則行其道則將謂子君子也小子勉之
+  hash: sha256:a7c919ebd10e272eee6c9ac99f947a75557ef5708996ec3e76f5749e9e1cdcf2
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1d0040_WYG_018-1a, image: WYG0108/WYG0108-0756a.png}
+metadata:
+  title: 儀禮述註
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:09:20.295897'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR1d0040/KR1d0040_018.txt
+hash: sha256:07ba879fca4c4a9df1f0d995099c06de488eca87e4fd4610c763bbbc96b2ce6b
